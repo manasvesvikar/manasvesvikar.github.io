@@ -100,26 +100,12 @@
     }
 
     .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 3px 9px;
-      background: var(--accent-emerald-dim);
-      border: 1px solid rgba(16, 185, 129, 0.25);
-      border-radius: 999px;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--accent-emerald);
-      font-weight: 500;
-    }
+  ...
+}
 
-    .status-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--accent-emerald);
-      box-shadow: 0 0 6px var(--accent-emerald);
-    }
+.status-dot {
+  ...
+}
 
     nav.nav-links {
       display: flex;
@@ -363,16 +349,9 @@
 
     .entry-bullets li::before {
       content: "—";
-      position: absolute;
-      left: 0;
-      color: var(--accent-blue);
-      font-family: var(--font-mono);
-    }
-
-    .entry-bullets li strong {
-      color: var(--text-main);
-      font-weight: 600;
-    }
+     <div class="brand-group">
+  <a href="#" class="brand-name">Manas Vesvikar</a>
+</div>
 
     /* Projects Grid */
     .projects-grid {
