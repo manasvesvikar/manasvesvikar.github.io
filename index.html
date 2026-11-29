@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -94,18 +95,10 @@
     .brand-name {
       font-family: var(--font-display);
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1.1rem;
       letter-spacing: -0.02em;
       color: var(--text-main);
     }
-
-    .status-badge {
-  ...
-}
-
-.status-dot {
-  ...
-}
 
     nav.nav-links {
       display: flex;
@@ -349,9 +342,16 @@
 
     .entry-bullets li::before {
       content: "—";
-     <div class="brand-group">
-  <a href="#" class="brand-name">Manas Vesvikar</a>
-</div>
+      position: absolute;
+      left: 0;
+      color: var(--accent-blue);
+      font-family: var(--font-mono);
+    }
+
+    .entry-bullets li strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
 
     /* Projects Grid */
     .projects-grid {
@@ -494,7 +494,7 @@
       background: var(--accent-blue);
     }
 
-    /* Certifications & Education Strip */
+    /* Credentials Subgrid */
     .credentials-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -627,10 +627,6 @@
       <div class="nav-inner">
         <div class="brand-group">
           <a href="#" class="brand-name">Manas Vesvikar</a>
-          <div class="status-badge">
-            <span class="status-dot"></span>
-            STEM OPT • US Open
-          </div>
         </div>
         <nav class="nav-links">
           <a href="#metrics">Impact</a>
@@ -955,7 +951,6 @@
   </footer>
 
   <script>
-    // Copy email action with visual feedback
     const copyBtn = document.getElementById('copy-btn');
     if (copyBtn) {
       copyBtn.addEventListener('click', (e) => {
@@ -976,3 +971,5 @@
   </script>
 </body>
 </html>
+
+```
